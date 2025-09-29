@@ -1,7 +1,7 @@
 # Bugtory
-(2025-03-08 ~ 2025-05-20)
-Bugtory는 Kotlin Multiplatform과 Compose Multiplatform을 사용하여 개발된 크로스 플랫폼 버그 리포팅 애플리케이션입니다. Android, iOS, Web, Desktop을 지원합니다.
-창업동아리 활동에서 MVP를 만들기 위해 진행했던, 최초의 kotlin 프로젝트.
+- (2025-03-08 ~ 2025-05-20)
+- Bugtory는 Kotlin Multiplatform과 Compose Multiplatform을 사용하여 개발된 크로스 플랫폼 버그 리포팅 애플리케이션입니다. Android, iOS, Web, Desktop을 지원합니다.
+- 창업동아리 활동에서 MVP를 만들기 위해 진행했던, 최초의 kotlin 프로젝트.
 
 ## 주요 기능
 
