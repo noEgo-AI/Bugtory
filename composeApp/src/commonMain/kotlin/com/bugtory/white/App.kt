@@ -744,7 +744,6 @@ fun LoginScreen(onNavigate: (Screen, Int?) -> Unit, btnIndex: Int?) {
                             Text("로그인")
                         }
                     }
-
                     Button({onNavigate(Screen.Login, 2)}, Modifier.fillMaxWidth().height(isHeight/6).padding(4.dp),
                         colors = ButtonDefaults.buttonColors(
                             backgroundColor = Color.White, // ✅ 꿀벌 노랑 (책갈피 느낌)

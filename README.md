@@ -1,21 +1,61 @@
-This is a Kotlin Multiplatform project targeting Android, iOS, Web, Desktop.
+# Bugtory
 
-* `/composeApp` is for code that will be shared across your Compose Multiplatform applications.
-  It contains several subfolders:
-  - `commonMain` is for code that’s common for all targets.
-  - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name.
-    For example, if you want to use Apple’s CoreCrypto for the iOS part of your Kotlin app,
-    `iosMain` would be the right folder for such calls.
+Bugtory는 Kotlin Multiplatform과 Compose Multiplatform을 사용하여 개발된 크로스 플랫폼 버그 리포팅 애플리케이션입니다. Android, iOS, Web, Desktop을 지원합니다.
+창업동아리 활동에서 MVP를 만들기 위해 진행했던, 최초의 kotlin 프로젝트.
 
-* `/iosApp` contains iOS applications. Even if you’re sharing your UI with Compose Multiplatform, 
-  you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
+## 주요 기능
 
+- QR 코드 스캐닝을 통한 빠른 버그 리포팅
+- 크로스 플랫폼 지원 (Android, iOS, Web, Desktop)
+- 실시간 메시지 전송
+- 직관적인 사용자 인터페이스
 
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html),
-[Compose Multiplatform](https://github.com/JetBrains/compose-multiplatform/#compose-multiplatform),
-[Kotlin/Wasm](https://kotl.in/wasm/)…
+## 프로젝트 구조
 
-We would appreciate your feedback on Compose/Web and Kotlin/Wasm in the public Slack channel [#compose-web](https://slack-chats.kotlinlang.org/c/compose-web).
-If you face any issues, please report them on [GitHub](https://github.com/JetBrains/compose-multiplatform/issues).
+* `/composeApp` - 모든 플랫폼에서 공유되는 Compose Multiplatform 코드
+  - `commonMain` - 모든 플랫폼에서 공통으로 사용되는 코드
+  - `androidMain` - Android 전용 코드 (카메라, ML Kit 바코드 스캐닝 포함)
+  - `iosMain` - iOS 전용 코드
+  - `desktopMain` - Desktop 전용 코드
+  - `wasmJsMain` - Web 전용 코드
 
-You can open the web application by running the `:composeApp:wasmJsBrowserDevelopmentRun` Gradle task.
+* `/iosApp` - iOS 애플리케이션 진입점
+
+## 기술 스택
+
+- **Kotlin Multiplatform** - 크로스 플랫폼 개발
+- **Compose Multiplatform** - UI 프레임워크
+- **CameraX** - Android 카메라 기능
+- **ML Kit** - 바코드/QR 코드 인식
+- **Kotlinx DateTime** - 날짜/시간 처리
+- **Coroutines** - 비동기 처리
+
+## 빌드 및 실행
+
+### Android
+```bash
+./gradlew :composeApp:assembleDebug
+```
+
+### iOS
+Xcode에서 `iosApp` 프로젝트를 열고 빌드
+
+### Desktop
+```bash
+./gradlew :composeApp:run
+```
+
+### Web
+```bash
+./gradlew :composeApp:wasmJsBrowserDevelopmentRun
+```
+
+## 개발 환경
+
+- **Android Studio** 또는 **IntelliJ IDEA**
+- **Xcode** (iOS 개발 시)
+- **JDK 11** 이상
+
+## 라이선스
+
+이 프로젝트는 개인 프로젝트입니다.
